@@ -1,0 +1,80 @@
+/* Estilos do corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+/* Estilos do cabeçalho */
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Estilos da navegação */
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Estilos do conteúdo principal */
+main {
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+}
+
+/* Estilos do título principal */
+h2 {
+    color: #333;
+}
+
+/* Estilos do parágrafo */
+p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Estilos da imagem */
+img {
+    border: 2px solid #333;
+    margin: 10px 0;
+    display: block;
+}
+
+/* Estilos do botão */
+button {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* Estilos do rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
